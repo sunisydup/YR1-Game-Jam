@@ -8,6 +8,10 @@ public class PauseIcons : MonoBehaviour
 
     public GameObject PauseCanvas;
 
+    public GameObject MainMenuCanvas;
+
+    public GameObject ControlCanvas;
+
     public bool paused = false;
     // Start is called before the first frame update
     void Start()
@@ -37,8 +41,21 @@ public class PauseIcons : MonoBehaviour
         
     }
 
+    public void controlmenu()
+    {
+        MainMenuCanvas.SetActive(false);
+        ControlCanvas.SetActive(true);
+    }
+
+    public void mainmenufromcontrol()
+    {
+        ControlCanvas.SetActive(false);
+        MainMenuCanvas.SetActive(true );
+    }
+
     public void Loadmenu()
     {
+        Time.timeScale = 1;
         SceneManager.LoadScene("MainMenu");
     }
 

@@ -6,7 +6,7 @@ public class PlayerMovement : MonoBehaviour
 {
     [Header("Movement")]
     public float movespeed;
-
+    public bool canmove;
     public Transform orientation;
 
     public float groundDrag;
@@ -41,9 +41,13 @@ public class PlayerMovement : MonoBehaviour
 
     private void MovePlayer()
     {
-        moveDir = orientation.forward * Vmove + orientation.right * Hmove;
+       
+        
+            moveDir = orientation.forward * Vmove + orientation.right * Hmove;
 
-        rb.AddForce(moveDir.normalized * movespeed);
+            rb.AddForce(moveDir.normalized * movespeed);
+        
+        
     }
 
     // Update is called once per frame
@@ -52,7 +56,7 @@ public class PlayerMovement : MonoBehaviour
         myinput();
 
         //Grounded Check
-        grounded = Physics.Raycast(transform.position, Vector3.down, playerheight * 0.5f -0.2f, WhatsGround);
+        grounded = Physics.Raycast(transform.position, Vector3.down, playerheight * 0.5f + 0.2f, WhatsGround);
 
         // handle drag
        

@@ -5,6 +5,11 @@ using UnityEngine.SceneManagement;
 
 public class PauseIcons : MonoBehaviour
 {
+    public GameObject VisualTerm;
+
+    public GameObject AudioTerm;
+
+    public GameObject InfoTerm;
 
     public GameObject PauseCanvas;
 
@@ -73,5 +78,23 @@ public class PauseIcons : MonoBehaviour
             Time.timeScale = 1;
             Cursor.lockState = CursorLockMode.Locked;
         }
+    }
+
+    public void backaudio()
+    {
+        AudioTerm.SetActive(false);
+        Cursor.lockState = CursorLockMode.Locked;
+    }
+
+    public void backvisual()
+    {
+        VisualTerm.SetActive(false);
+        Cursor.lockState = CursorLockMode.Locked;
+    }
+
+    public void backinfo()
+    {
+        InfoTerm.SetActive(false);
+        Cursor.lockState = CursorLockMode.Locked;
     }
 }

@@ -11,10 +11,10 @@ TagManager:
   - WhatsGround
   - Water
   - UI
-  - 
-  - 
-  - 
-  - 
+  - Interactible
+  - InfoTerminal
+  - AudioTerminal
+  - VisualTerminal
   - 
   - 
   - 

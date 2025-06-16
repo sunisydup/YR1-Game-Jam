@@ -1064,6 +1064,7 @@ GameObject:
   - component: {fileID: 768037344}
   - component: {fileID: 768037343}
   - component: {fileID: 768037342}
+  - component: {fileID: 768037346}
   m_Layer: 7
   m_Name: InfoTerminal
   m_TagString: Untagged
@@ -1157,6 +1158,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 729149589}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &768037346
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 768037341}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d19a6fac1a644634dad2e1d527d17832, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Canvas: {fileID: 15423741}
 --- !u!1 &774913189
 GameObject:
   m_ObjectHideFlags: 0
@@ -1757,7 +1771,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -444, y: 277}
+  m_AnchoredPosition: {x: -503, y: 189.9}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &956810373
@@ -1984,6 +1998,9 @@ MonoBehaviour:
   InfoTerminal:
     serializedVersion: 2
     m_Bits: 128
+  TerminalMask:
+    serializedVersion: 2
+    m_Bits: 896
   VisualTerminal:
     serializedVersion: 2
     m_Bits: 512
@@ -2186,7 +2203,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -444, y: 277}
+  m_AnchoredPosition: {x: -513, y: 170.6}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1062322868
@@ -2319,7 +2336,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -444, y: 277}
+  m_AnchoredPosition: {x: -550, y: 189.8}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1070305167
@@ -2739,6 +2756,7 @@ GameObject:
   - component: {fileID: 1210168724}
   - component: {fileID: 1210168723}
   - component: {fileID: 1210168722}
+  - component: {fileID: 1210168725}
   m_Layer: 9
   m_Name: VisualTerminal
   m_TagString: Untagged
@@ -2832,6 +2850,19 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1210168720}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1210168725
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1210168720}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d19a6fac1a644634dad2e1d527d17832, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Canvas: {fileID: 529370010}
 --- !u!1 &1276781818
 GameObject:
   m_ObjectHideFlags: 0
@@ -3078,6 +3109,7 @@ MonoBehaviour:
   MainMenuCanvas: {fileID: 0}
   ControlCanvas: {fileID: 0}
   paused: 0
+  toi: {fileID: 963194230}
 --- !u!1 &1312113095
 GameObject:
   m_ObjectHideFlags: 0
@@ -3826,6 +3858,7 @@ GameObject:
   - component: {fileID: 1549601564}
   - component: {fileID: 1549601563}
   - component: {fileID: 1549601562}
+  - component: {fileID: 1549601565}
   m_Layer: 8
   m_Name: AudioTerminal
   m_TagString: Untagged
@@ -3919,6 +3952,19 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1549601560}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1549601565
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1549601560}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d19a6fac1a644634dad2e1d527d17832, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Canvas: {fileID: 1374964040}
 --- !u!1 &1593554677 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -5711052370896006010, guid: 1a33a5ad5ecae43409f32215b965fca8, type: 3}

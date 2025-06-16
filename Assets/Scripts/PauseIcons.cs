@@ -18,6 +18,8 @@ public class PauseIcons : MonoBehaviour
     public GameObject ControlCanvas;
 
     public bool paused = false;
+
+    public TeleportOnInteract toi;
     // Start is called before the first frame update
     void Start()
     {
@@ -27,7 +29,7 @@ public class PauseIcons : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (!paused & Input.GetKeyDown(KeyCode.Escape))
+        if (!paused & Input.GetKeyDown(KeyCode.Tab))
         {
             PauseCanvas.SetActive(true);
             paused = true;
@@ -36,7 +38,7 @@ public class PauseIcons : MonoBehaviour
         }
 
         else
-            if (paused & Input.GetKeyDown(KeyCode.Escape))
+            if (paused & Input.GetKeyDown(KeyCode.Tab))
         {
             PauseCanvas.SetActive(false);
             paused = false;
@@ -78,23 +80,22 @@ public class PauseIcons : MonoBehaviour
             Time.timeScale = 1;
             Cursor.lockState = CursorLockMode.Locked;
         }
+
+        
     }
 
     public void backaudio()
     {
-        AudioTerm.SetActive(false);
-        Cursor.lockState = CursorLockMode.Locked;
+        toi.clearinteract(AudioTerm);
     }
 
     public void backvisual()
     {
-        VisualTerm.SetActive(false);
-        Cursor.lockState = CursorLockMode.Locked;
+        toi.clearinteract(VisualTerm);
     }
 
     public void backinfo()
     {
-        InfoTerm.SetActive(false);
-        Cursor.lockState = CursorLockMode.Locked;
+        toi.clearinteract(InfoTerm);
     }
 }

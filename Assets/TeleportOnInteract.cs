@@ -52,7 +52,7 @@ public class TeleportOnInteract : MonoBehaviour
     void Update()
     {
         RaycastHit outHit;
-        if(Physics.Raycast(transform.position, CachedCamera.transform.forward, out outHit, 50f, TerminalMask))
+        if(Physics.Raycast(transform.position, CachedCamera.transform.forward, out outHit, 25f, TerminalMask))
         {
             Debug.Log($"Hitting Terminal");
             interacticon.SetActive(true);

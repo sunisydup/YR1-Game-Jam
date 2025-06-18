@@ -61,9 +61,9 @@ jobs:
           # Directory or .zip file of the game data. Zip files are slower to upload.
           gameData: WebGL
           # Itch.io username of the game owner. e.g. in finji/overland this would be finji.
-          itchUsername: spyderweb-studios
+          itchUsername: racomen
           # Itch.io id of the game. e.g. in finji/overland this would be overland.
-          itchGameId: Demo
+          itchGameId: Game
           # Channel name of the game: https://itch.io/docs/butler/pushing.html#channel-names
           buildChannel: WebGL
             
